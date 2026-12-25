@@ -121,4 +121,8 @@ databricks-ecommerce-project/
 
 ## 8. Project Outcome
 
-Developed an end-to-end data engineering pipeline that transforms raw e-commerce data into analytics-ready datasets using Databricks and Apache Spark, with incremental processing, data quality validation, workflow orchestration, automated testing, and CI/CD deployment.
+Developed an end-to-end data engineering pipeline that transforms raw e-commerce data into analytics-ready datasets using Databricks and Apache Spark, with incremental processing, data quality validation, workflow orchestration, automated testing, and CI/CD deployment.                
+
+
+## 9.Architecture diagram
+<img width="2384" height="2148" alt="image" src="https://github.com/user-attachments/assets/9e0bebc6-3cbe-4e7b-b57f-3cc4511f5a82" />
